@@ -1,0 +1,16 @@
+{
+  "sources": { "src": "master.mp4" },
+  "ranges": [
+    { "start": 55.80,  "end": 62.92,  "_": "HOOK  ChatGPT is absolutely terrible for research in 2026, and anyone that says otherwise are stuck in 2023." },
+    { "start": 71.63,  "end": 79.78,  "_": "COPILOT  Copilot is even worse. I'm convinced anyone using Copilot for anything is forced by their boss because it's made by Microsoft." },
+    { "start": 84.37,  "end": 88.10,  "_": "PERPLEXITY  Perplexity is really good. I really like the Perplexity search API." },
+    { "start": 93.60,  "end": 95.34,  "_": "GROK a  Grok is also really good," },
+    { "start": 99.36,  "end": 104.00, "_": "GROK b  specifically for news related things because it has access to all of X. I'm putting it in A tier." },
+    { "start": 105.75, "end": 110.30, "_": "MANUS  Manus is alright. I wouldn't really recommend it for research, so I'm gonna put it in B tier." },
+    { "start": 112.42, "end": 116.92, "_": "CLAUDE  Claude isn't really that good, isn't really that bad either. I'm gonna put it in A tier." },
+    { "start": 122.90, "end": 126.18, "_": "GEMINI a  Gemini is the absolute GOAT of research   (he DRAWS OUT 'research' to ~126.18; whisper's 125.89 end was loose by 0.3s and cutting there beheaded the -ch. 126.18-126.195 is the silent /b/ closure of the next word, so this stops before the b-burst.)" },
+    { "start": 130.48, "end": 132.99, "_": "GEMINI b  Because it's based on all the data from Google.   (take 1 stumbled: 'based on [0.49s pause] Google' - whisper even dropped the Google. This take is continuous 130.525-132.938.)" },
+    { "start": 140.76, "end": 145.86, "_": "NOTEBOOKLM  because NotebookLM is also based on Gemini, it's also GOATed for research." },
+    { "start": 160.68, "end": 166.48, "_": "CTA  if you want a fully free guide for what AI is to use and when, just comment FREE and I'll send it to you completely for free.  (the 156.58-158.55 attempt is a false start - it dies on 'guide for,')" }
+  ]
+}

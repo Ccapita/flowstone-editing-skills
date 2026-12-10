@@ -1,0 +1,6 @@
+{
+  "_": "Pornire pentru fix_transcript.py pe un reel FlowStone. Brandurile (FlowStone, Claude, Claude Code, SPV, ANAF, Codrin, ChatGPT, n8n) sunt deja în script; aici pui doar ce a greșit transcrierea în proiectul ăsta. Regulile «context» schimbă cuvântul doar după cel dinainte; nu adăuga perechi ambigue («cu ei», «de ei» = «cu ei/de ei» chiar înseamnă «ei»).",
+  "merge": [["chat", "gpt", "ChatGPT"], ["note", "book", "NotebookLM"]],
+  "rename": {"jemini": "Gemini", "jeminai": "Gemini", "perplexiti": "Perplexity", "lovabl": "Lovable", "copailot": "Copilot"},
+  "context": [["despre", "ei", "AI"], ["despre", "ea", "AI"], ["un", "ei", "AI"], ["un", "ea", "AI"]]
+}

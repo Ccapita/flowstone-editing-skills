@@ -1,0 +1,79 @@
+[
+  {
+    "sfx": "tick",
+    "word": 7,
+    "offset": 0.52,
+    "vol": 0.2,
+    "note": "ChatGPT tile lands in D"
+  },
+  {
+    "sfx": "tick",
+    "word": 20,
+    "offset": 0.52,
+    "vol": 0.2,
+    "note": "Copilot tile lands in D"
+  },
+  {
+    "sfx": "whoosh",
+    "word": 23,
+    "offset": 0.26,
+    "vol": 0.18,
+    "note": "B-roll card cuts in"
+  },
+  {
+    "sfx": "tick",
+    "word": 41,
+    "offset": 0.52,
+    "vol": 0.2,
+    "note": "Perplexity lands in A"
+  },
+  {
+    "sfx": "tick",
+    "word": 53,
+    "offset": 0.52,
+    "vol": 0.2,
+    "note": "Grok lands in A"
+  },
+  {
+    "sfx": "pop",
+    "word": 62,
+    "offset": 0.12,
+    "vol": 0.16,
+    "note": "live dot on the Grok tile"
+  },
+  {
+    "sfx": "tick",
+    "word": 90,
+    "offset": 0.18,
+    "vol": 0.2,
+    "note": "Manus lands in B"
+  },
+  {
+    "sfx": "tick",
+    "word": 107,
+    "offset": 0.16,
+    "vol": 0.2,
+    "note": "Claude lands in A"
+  },
+  {
+    "sfx": "tick",
+    "word": 113,
+    "offset": 0.3,
+    "vol": 0.22,
+    "note": "Gemini lands in S"
+  },
+  {
+    "sfx": "tick",
+    "word": 137,
+    "offset": 0.22,
+    "vol": 0.2,
+    "note": "NotebookLM lands in S"
+  },
+  {
+    "sfx": "ding",
+    "word": 156,
+    "offset": 0.3,
+    "vol": 0.26,
+    "note": "FREE finishes typing"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "cut": "edit/final.mp4",
+  "cut_wide": "edit/final_wide.mp4",
+  "matte": "edit/final_matte.mp4",
+  "cards": "cards/cards_all.mp4",
+  "captions": "edit/capt",
+  "out": "renders/v1.mp4",
+  "_music": "Fără muzică în randare: Codrin o pune din biblioteca Instagram la postare. Dacă o vrei totuși: \"music\": {\"file\": \"audio/track.mp3\", \"start\": 1.973, \"vol\": 0.17, \"fade_out\": 1.1}",
+  "broll": [
+    { "file": "broll/exemplu.mp4", "at": 9.7, "until": 14.3, "trim": [0.15, 4.75],
+      "_": "pornește la ≥0,9 s după ce o placă aterizează, ca așezarea să-și aibă momentul; niciodată peste CTA" }
+  ]
+}

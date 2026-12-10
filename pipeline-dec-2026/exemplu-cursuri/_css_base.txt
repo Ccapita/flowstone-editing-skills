@@ -1,0 +1,91 @@
+
+@font-face{font-family:"Inter";src:url("assets/fonts/Inter.ttf") format("truetype");font-weight:100 900}
+@font-face{font-family:"Montserrat";src:url("assets/fonts/Montserrat-VariableFont_wght.ttf") format("truetype");font-weight:100 900}
+@font-face{font-family:"MontI";src:url("assets/fonts/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");font-weight:100 900;font-style:italic}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:"SF Pro Display",-apple-system,"Helvetica Neue",sans-serif;color:#0B0F17}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden}
+#bgz{position:absolute;inset:0;z-index:0}
+.beat{position:absolute;inset:0;transform-origin:50% 22%;z-index:3}
+.lg{width:1em;height:1em;vertical-align:-0.14em;flex:none}
+.vw{position:absolute;inset:0;overflow:hidden}
+#vwA{z-index:1}#vwP{z-index:5}#vwB{z-index:10}
+.cam{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#under{position:absolute;inset:0;z-index:7}#over{position:absolute;inset:0;z-index:15}
+.gw{position:absolute;inset:0;opacity:.7}
+#over .blk:before{display:none}
+#wfl{position:absolute;inset:0;background:#fff;opacity:0;z-index:12;pointer-events:none}
+/* --- blocurile tapos --- */
+.blk{position:absolute;left:50px;right:50px;top:1196px;display:none;flex-direction:column;align-items:center;opacity:0;text-align:center;
+  isolation:isolate;font-family:"Inter",sans-serif}
+.blk:before{content:"";position:absolute;left:-40px;right:-40px;top:-50px;bottom:-60px;z-index:-1;
+  background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,.42) 0%,rgba(0,0,0,.22) 45%,rgba(0,0,0,0) 72%)}
+.blk.hk{top:1290px}.blk.bh{top:1295px}
+.ln{display:flex;flex-wrap:nowrap;justify-content:center;align-items:baseline;white-space:nowrap}
+.mic{font-size:58px;font-weight:700;color:#fff;letter-spacing:-1.4px;line-height:1.05;gap:0 14px;
+  text-shadow:0 0 2px rgba(0,0,0,.6),0 2px 14px rgba(0,0,0,.6)}
+.mare{font-size:124px;font-weight:900;letter-spacing:-5.5px;line-height:.96;margin-top:-4px;gap:0 24px}
+.mare .tk,.hl{background:var(--gr);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 1.5px rgba(0,0,0,.55)) drop-shadow(0 4px 12px rgba(0,0,0,.45)) drop-shadow(0 0 26px rgba(var(--g),.5));padding:0 4px}
+.mic .hl{font-weight:900;text-shadow:none;padding:0 2px}
+.tk{display:inline-block;opacity:0}
+.blk.ttk .mare .tk,.blk.ttk .hl{background:none;color:#fff;-webkit-text-fill-color:#fff;filter:none;
+  text-shadow:-5px -4px 0 #25F4EE,5px 4px 0 #FE2C55,0 6px 18px rgba(0,0,0,.5)}
+/* --- hook pe perete --- */
+#wall{position:absolute;inset:0;z-index:4}
+.wbg{position:absolute;inset:0;background:radial-gradient(560px 420px at 10% 6%,rgba(25,228,248,.22),transparent 70%),
+  radial-gradient(620px 500px at 94% 32%,rgba(136,40,222,.24),transparent 70%),
+  linear-gradient(180deg,#0B0F17 0%,#0B0F17 9%,rgba(11,15,23,.93) 12%,rgba(11,15,23,.9) 35%,rgba(11,15,23,.74) 60%,rgba(11,15,23,.5) 85%,rgba(11,15,23,.4) 100%)}
+#wlei{position:absolute;left:0;right:0;top:140px;text-align:center;opacity:0}
+.wll{font-family:"Inter";font-size:42px;font-weight:700;color:rgba(255,255,255,.75);letter-spacing:.5px}
+.wln{font-family:"Inter";font-size:168px;font-weight:900;letter-spacing:-7px;line-height:1;color:#fff}
+.wln small{font-size:70px;letter-spacing:-2px;margin-left:14px;color:rgba(255,255,255,.8)}
+#wcli{position:absolute;left:0;right:0;top:395px;text-align:center;font-family:"MontI";font-style:italic;font-weight:900;font-size:112px;
+  letter-spacing:-4px;line-height:1;opacity:0}
+#wcli span{background:linear-gradient(100deg,#F4FF4A 0%,#C6FF3A 50%,#7CF04A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 16px}
+#wqq{display:inline-block;color:#ff5470;-webkit-text-fill-color:#ff5470;text-shadow:0 0 40px rgba(255,84,112,.6)}
+.wg{position:absolute;left:0;right:0;top:150px;height:440px;display:flex;align-items:center;justify-content:center;font-size:440px;opacity:0}
+.wg svg{width:1em;height:1em;filter:drop-shadow(0 24px 60px rgba(0,0,0,.55))}
+#wg1 svg{filter:drop-shadow(0 0 60px rgba(10,132,255,.55))}
+#wg2 svg{filter:drop-shadow(0 0 50px rgba(254,44,85,.35))}
+.ws{position:absolute;left:455px;top:330px;width:170px;height:170px;border-radius:42px;display:flex;align-items:center;justify-content:center;
+  font-size:104px;background:#fff;box-shadow:0 22px 56px rgba(0,0,0,.5);opacity:0}
+.ws.tt{background:#000;box-shadow:0 0 0 2px rgba(255,255,255,.16),0 22px 56px rgba(0,0,0,.5)}
+/* --- ecranele, pe tot fundalul --- */
+.scr{position:absolute;inset:0;overflow:hidden;background:#fff}
+.scr.glow{background:radial-gradient(700px 520px at 0% 0%,rgba(25,228,248,.14),transparent 70%),
+  radial-gradient(720px 620px at 100% 38%,rgba(136,40,222,.12),transparent 70%),#fff}
+.scr.white{background:#fff}
+.scr.tk{background:radial-gradient(900px 700px at 70% 20%,#26304a 0%,#121722 55%,#05070b 100%);color:#fff}
+.demo{position:absolute;font-style:normal;font-size:20px;font-weight:800;letter-spacing:2px;color:#6b7385;border:2px solid #c9ceda;border-radius:10px;padding:3px 10px;z-index:3}
+.stp{font-style:normal;font-size:28px;font-weight:900;color:#fff;background:linear-gradient(110deg,#19E4F8,#3C6CF0 52%,#8828DE);border-radius:16px;padding:7px 18px;white-space:nowrap}
+.stp.b{position:absolute;left:40px;top:700px}
+.fav{display:inline-flex;flex:none;width:46px;height:46px;border-radius:50%;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:23px;
+  background:linear-gradient(135deg,#19E4F8,#3C6CF0 52%,#8828DE)}
+/* 9 CTA */
+.dmn{position:absolute;left:44px;right:44px;top:125px;display:flex;gap:20px;align-items:center;background:#fff;border-radius:28px;padding:20px 26px;opacity:0;
+  box-shadow:0 20px 50px rgba(11,15,23,0.14);border:1px solid #eef0f4;z-index:2}
+.fsl{width:78px;height:78px;border-radius:50%;object-fit:contain;background:#fff;border:1px solid #eee;flex:none}.dmn b{font-size:26px}.dmn p{font-size:32px;line-height:1.2}
+.igs{position:absolute;left:44px;right:44px;top:290px;height:330px;border-radius:34px;background:#fff;padding:18px 32px;overflow:hidden;box-shadow:0 30px 70px rgba(11,15,23,0.16);opacity:0}
+.igt{text-align:center;font-size:32px;font-weight:800;padding-bottom:12px;border-bottom:1px solid #eee;margin-bottom:14px}
+.igc{display:flex;align-items:center;gap:16px;height:100px;opacity:0}.igc b{font-size:26px}
+.igc p{font-family:"Inter";font-size:56px;font-weight:900;background:linear-gradient(90deg,#19E4F8,#3C6CF0,#8828DE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.av{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;font-weight:800;color:#fff;width:60px;height:60px;font-size:24px;flex:none;background:linear-gradient(135deg,#3C6CF0,#8828DE)}
+.igin{position:absolute;left:24px;right:24px;bottom:22px;display:flex;align-items:center;gap:14px}
+.igf{flex:1;border:2px solid #dfe2ea;border-radius:36px;padding:14px 22px;font-size:30px}.igf .ph{color:#8e8e8e}.igf .on{font-weight:900}
+.postb{font-size:30px;color:#0095f6;opacity:0.4}
+
+/* --- 2 dec, după nota lui Codrin: fără decupaj și fără fundal în spate; tu întreg, cardurile deasupra capului --- */
+#vwP{display:none}
+#vwB{transform:translateY(252px)}
+.scr,.scr.glow,.scr.white,.scr.map0{background:transparent!important}
+.zone{position:absolute;inset:0;transform:scale(.9);transform-origin:50% 4%}
+.wbg{background:linear-gradient(180deg,rgba(11,15,23,.72) 0%,rgba(11,15,23,.55) 20%,rgba(11,15,23,.22) 31%,rgba(11,15,23,0) 38%)!important}
+.demo{background:#fff}
+.ph1 small,.ad2 small,.gen,.ptl{display:inline-block}
+.ph1 small,.ad2 small{background:#fff;border-radius:12px;padding:2px 12px}
+.blk,.blk.hk,.blk.bh{top:1370px!important}
+#wp .fbi{display:none}
+
+/* 5 dec, nota lui Codrin: fără stratul cu mâinile (dubla fața, „clona”) */
+#vwB,#vwP{display:none!important}
